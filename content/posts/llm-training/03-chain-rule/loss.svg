@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="336" viewBox="0 0 580 336" role="img" aria-labelledby="title desc">
+  <title id="title">损失随权重的变化</title>
+  <desc id="desc">损失 L = (2w − 10)² 在 (3, 16) 处的切线斜率为 −16，最低点为 (5, 0)。</desc>
+  <g fill="none">
+    <path stroke="#d0d5db" d="M44 44H524M44 108H524M44 172H524M44 236H524"/>
+    <path stroke="#454e5a" stroke-width="1.6" d="M44 32V300H548"/>
+    <path stroke="#485462" stroke-dasharray="4 5" d="M164 236V300"/>
+    <path stroke="#205854" stroke-width="3.8" stroke-linecap="round" d="M44 44Q284 556 524 44"/>
+    <path stroke="#994735" stroke-width="2.8" stroke-dasharray="8 6" d="M44 108L224 300"/>
+    <path stroke="#68737c" stroke-width="1.25" d="M318 144H334L410 229.44M164 236L208 215"/>
+    <path stroke="#994735" stroke-width="1.2" d="M96 172L104 200V255"/>
+    <path stroke="#205854" stroke-width="1.2" d="M328 291.4L386 280"/>
+  </g>
+  <g stroke="white" stroke-width="2">
+    <circle fill="#994735" cx="164" cy="236" r="6.5"/>
+    <circle fill="#205854" cx="284" cy="300" r="6.5"/>
+  </g>
+  <g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" fill="#202a35" font-size="16">
+    <g text-anchor="end">
+      <text x="32" y="50">64</text>
+      <text x="32" y="114">48</text>
+      <text x="32" y="178">32</text>
+      <text x="32" y="242">16</text>
+      <text x="32" y="306">0</text>
+    </g>
+    <g text-anchor="middle" transform="translate(0 325)">
+      <text x="44">1</text>
+      <text x="104">2</text>
+      <text x="164">3</text>
+      <text x="224">4</text>
+      <text x="284">5</text>
+      <text x="344">6</text>
+      <text x="404">7</text>
+      <text x="464">8</text>
+      <text x="524">9</text>
+    </g>
+    <text x="10" y="24" font-size="17">损失 L</text>
+    <text x="518" y="282">权重 w</text>
+    <g font-size="18">
+      <text x="194" y="150" fill="#205854">L = (2w − 10)²</text>
+      <text x="188" y="207">(3, 16)</text>
+      <text x="76" y="274" fill="#91412f">斜率 −16</text>
+      <text x="398" y="282" fill="#205854">最低点 (5, 0)</text>
+    </g>
+  </g>
+</svg>

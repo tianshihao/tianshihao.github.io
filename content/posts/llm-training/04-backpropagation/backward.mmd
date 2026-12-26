@@ -1,0 +1,32 @@
+---
+config:
+  theme: base
+  themeVariables:
+    fontFamily: 'Arial, PingFang SC, sans-serif'
+    fontSize: 16px
+    lineColor: '#273747'
+    edgeLabelBackground: '#ffffff'
+  themeCSS: |
+    .node rect { rx: 11px; ry: 11px; filter: drop-shadow(2px 3px 0 #27374722); }
+    .edgeLabel p { color: #182935; background-color: white; }
+  flowchart:
+    curve: linear
+    nodeSpacing: 54
+    rankSpacing: 50
+    padding: 14
+    diagramPadding: 9
+---
+flowchart TD
+    L("损失 L = 9<br/>∂L/∂L = 1") -->|"乘以 2u = −6"| U("误差 u = −3<br/>∂L/∂u = −6")
+    U -->|"乘以 1"| Y("预测值 ŷ = 7<br/>∂L/∂ŷ = −6")
+    Y -->|"乘以 x = 3"| W("权重 w = 2<br/>∂L/∂w = −18")
+    Y -->|"乘以 1"| B("偏置 b = 1<br/>∂L/∂b = −6")
+
+    classDef loss fill:#F5C18A,stroke:#273747,stroke-width:2.25px,color:#182935
+    classDef error fill:#CFB8E8,stroke:#273747,stroke-width:2.25px,color:#182935
+    classDef prediction fill:#A9CFF4,stroke:#273747,stroke-width:2.25px,color:#182935
+    classDef parameter fill:#96D8CA,stroke:#273747,stroke-width:2.25px,color:#182935
+    class L loss
+    class U error
+    class Y prediction
+    class W,B parameter
