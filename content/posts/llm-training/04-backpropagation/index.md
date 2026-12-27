@@ -7,6 +7,10 @@ series = ['大模型训练入门']
 series_weight = 40
 tags = ['神经网络', 'LLM']
 toc = true
+
+[[resources]]
+src = 'backward.png'
+params.density = 3
 +++
 
 **反向传播（Backpropagation）从损失出发，沿前向计算的相反顺序，逐步算出损失对各个参数的偏导数。** 在单输入模型中，这条路径从损失经过误差、预测值，最后分到权重和偏置。到达变量 $z$ 时，传来的是 $\partial L/\partial z$，表示损失 $L$ 对 $z$ 的变化率。反向传播结束时，参数的梯度已经算出，参数本身还没有更新。
