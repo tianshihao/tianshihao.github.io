@@ -1,6 +1,6 @@
 +++
 date = '2026-12-25T11:37:00+08:00'
-draft = true
+draft = false
 title = '第 4 讲　反向传播到底在传什么'
 description = '前向算出损失，反向算出梯度，优化器更新参数。'
 series = ['大模型训练入门']

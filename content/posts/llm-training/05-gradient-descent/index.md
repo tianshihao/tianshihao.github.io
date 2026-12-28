@@ -1,6 +1,6 @@
 +++
 date = '2026-12-25T11:38:00+08:00'
-draft = true
+draft = false
 title = '第 5 讲　梯度怎样更新参数'
 description = '固定学习率和固定更新量有什么区别？用同一条样本比较两种走法。'
 series = ['大模型训练入门']

@@ -1,6 +1,6 @@
 +++
 date = '2026-12-25T11:35:00+08:00'
-draft = true
+draft = false
 title = '第 2 讲　从加权求和到损失'
 description = '权重决定斜率，偏置决定截距。预测值相差很大，损失也可能相同。'
 series = ['大模型训练入门']

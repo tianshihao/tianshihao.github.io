@@ -1,6 +1,6 @@
 +++
 date = '2026-12-25T11:36:00+08:00'
-draft = true
+draft = false
 title = '第 3 讲　从切线斜率到链式法则'
 description = '固定哪些量，改变哪个量？从一条抛物线看懂梯度的符号。'
 series = ['大模型训练入门']
